@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Osita Bonita 💖</title>
+
+<style>
+body{
+  margin:0;
+  padding:0;
+  overflow:hidden;
+  font-family: Arial, sans-serif;
+  text-align:center;
+  color:white;
+  background: radial-gradient(circle at bottom, #14001f, #000000);
+}
+
+/* Galaxia estrellas */
+.stars{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:url("https://i.imgur.com/9aZ0XgD.png");
+  animation: moveStars 80s linear infinite;
+  opacity:0.5;
+  z-index:-2;
+}
+
+@keyframes moveStars{
+  from{transform:translateY(0);}
+  to{transform:translateY(-1500px);}
+}
+
+/* Explosión inicial */
+.flash{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:white;
+  animation: flashEffect 1.5s ease-out forwards;
+  z-index:5;
+}
+
+@keyframes flashEffect{
+  0%{opacity:1;}
+  100%{opacity:0; visibility:hidden;}
+}
+
+h1{
+  margin-top:80px;
+  font-size:2.3rem;
+  color:#ff66cc;
+}
+
+h2{
+  font-size:1.8rem;
+  min-height:40px;
+}
+
+/* Corazones */
+.heart{
+  position:fixed;
+  bottom:-20px;
+  animation: floatUp 8s linear infinite;
+  color:#ff4da6;
+}
+
+@key
